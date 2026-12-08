@@ -260,11 +260,11 @@
        preserveAspectRatio="xMidYMid meet"/>
 </g><!-- Brand -->
 <g font-family="Arial,Helvetica,sans-serif">
- <text x="55" y="78" fill="#e9c4c5" font-size="10" letter-spacing="5">THE DIGITAL UNIVERSE</text>
+ <text x="55" y="78" fill="#e9c4c5" font-size="21" font-weight="700" letter-spacing="2">FULL-STACK DEVELOPER  •  TECHNOLOGY ENTHUSIAST</text>
  <text x="52" y="140" fill="#fff" font-size="55" font-weight="900" letter-spacing="1">FAIZVOID</text>
  <rect x="55" y="155" width="205" height="2" fill="#e33142"/>
- <text x="56" y="187" fill="#fff0f0" font-size="11">EXPLORING TECHNOLOGY, ONE IDEA AT A TIME.</text>
- <text x="56" y="222" fill="#e29a9e" font-size="9" letter-spacing="3">CODE / CREATE / INNOVATE</text>
+ <text x="56" y="187" fill="#fff0f0" font-size="23" font-weight="700">TURNING IDEAS INTO POWERFUL DIGITAL EXPERIENCES.</text>
+ <text x="56" y="222" fill="#e29a9e" font-size="18" font-weight="700" letter-spacing="2">DESIGN  /  DEVELOP  /  INNOVATE</text>
 </g>
 
 <rect width="1200" height="330" filter="url(#texture)" opacity=".25"/>
