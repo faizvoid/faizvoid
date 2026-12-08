@@ -44,38 +44,6 @@ My work focuses on understanding how systems operate, solving problems through c
 
 ---
 
-## <img src="https://img.shields.io/badge/04-0866C6?style=flat-square" alt="04"/> GITHUB STATISTICS
-
-<div align="center">
-
-
-
-<br/>
-
-
-
-<br/>
-
-
-
-</div>
-
----
-
-## <img src="https://img.shields.io/badge/05-E62429?style=flat-square" alt="05"/> CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=faizvoid&theme=github_dark" width="140%" alt="GitHub contribution overview"/>
-
-<a href="https://github.com/faizvoid?tab=overview">
-<img src="https://img.shields.io/badge/VIEW_CONTRIBUTION_HISTORY-0866C6?style=for-the-badge&logo=github&logoColor=white" alt="View contribution history"/>
-</a>
-
-</div>
-
----
-
 ## <img src="https://img.shields.io/badge/06-0866C6?style=flat-square" alt="06"/> PROJECT DATABASE
 
 A selection of projects exploring web applications, automation, APIs, and interactive experiences.
