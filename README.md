@@ -71,29 +71,16 @@ I also maintain an interest in cybersecurity and responsible security practices,
 </div>
 ## `>_ CONTRIBUTION ACTIVITY`
 
-<div align="center">
+<p align="center">
+  <strong>A RECORD OF CONSISTENCY, PROGRESS AND CONTINUOUS BUILDING</strong>
+  <br/><br/>
+  <a href="https://github.com/faizvoid?tab=overview">
+    <img src="https://img.shields.io/badge/VIEW_LIVE_CONTRIBUTION_HISTORY-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE&labelColor=0D1117" alt="View GitHub contribution history"/>
+  </a>
+  <br/><br/>
+  <sub>LIVE CONTRIBUTION CALENDAR · UPDATED BY GITHUB</sub>
+</p>
 
-<sub>CONTRIBUTION MATRIX / ACTIVITY LOG</sub>
-
-<br/>
-
-**A RECORD OF CONSISTENCY, PROGRESS AND CONTINUOUS BUILDING**
-
-<br/><br/>
-
-<a href="https://github.com/faizvoid">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=faizvoid&bg_color=0D1117&color=C9D1D9&line=22D3EE&point=A78BFA&area=true&hide_border=true" width="100%" alt="Live GitHub contribution activity graph for faizvoid"/>
-</a>
-
-<br/><br/>
-
-<sub>LIVE PUBLIC ACTIVITY · GITHUB DATA · AUTOMATIC SERVICE REFRESH</sub>
-
-<br/>
-
-<sub>CONSISTENCY &nbsp; / &nbsp; PROGRESS &nbsp; / &nbsp; ENGINEERING</sub>
-
-</div>
 ## `>_ RECENT ACTIVITY`
 
 <div align="center">
@@ -146,20 +133,20 @@ I also maintain an interest in cybersecurity and responsible security practices,
 
 ## `>_ PROJECT DIRECTORY`
 
-These are curated projects retained from the existing profile. The scheduled updater also maintains a live index of public repositories below.
+Selected projects that represent my work, experiments and ongoing development.
 
 | Project | Description | Stack |
 |---|---|---|
 | [JarvisAI](https://github.com/faizvoid/JarvisAI) | Personal AI assistant project | Python |
-| [LaunchKit](https://github.com/faizvoid/launchkit-saas-template) | Responsive SaaS landing-page template | HTML Ãƒâ€šÃ‚Â· CSS Ãƒâ€šÃ‚Â· JavaScript |
-| [Task Management API](https://github.com/faizvoid/task-management-api) | REST API with CRUD, validation and SQLite | Python Ãƒâ€šÃ‚Â· Flask Ãƒâ€šÃ‚Â· SQLite |
-| [Romantic Bouquet](https://github.com/faizvoid/romantic-bouquet) Ãƒâ€šÃ‚Â· [Live](https://replit.com/@faizanehtesham/Romantic-Bouquet-Surprise) | Cinematic interactive surprise website | TypeScript |
-| [Royal Bites](https://github.com/faizvoid/Royal-Bites) | Web development project | HTML Ãƒâ€šÃ‚Â· CSS Ãƒâ€šÃ‚Â· JavaScript |
-| [Birthday V2](https://github.com/faizvoid/birthday_v2) | Creative browser-based project | JavaScript Ãƒâ€šÃ‚Â· HTML Ãƒâ€šÃ‚Â· CSS |
+| [LaunchKit](https://github.com/faizvoid/launchkit-saas-template) | Responsive SaaS landing-page template | HTML · CSS · JavaScript |
+| [Task Management API](https://github.com/faizvoid/task-management-api) | REST API with CRUD, validation and SQLite | Python · Flask · SQLite |
+| [Romantic Bouquet](https://github.com/faizvoid/romantic-bouquet) · [Live](https://replit.com/@faizanehtesham/Romantic-Bouquet-Surprise) | Cinematic interactive surprise website | TypeScript |
+| [Royal Bites](https://github.com/faizvoid/Royal-Bites) | Web development project | HTML · CSS · JavaScript |
+| [Birthday V2](https://github.com/faizvoid/birthday_v2) | Creative browser-based project | JavaScript · HTML · CSS |
 | [Insta-phish](https://github.com/faizvoid/Insta-phish) | Existing repository; purpose and safety scope not yet verified | Review pending |
 
 <!-- PUBLIC_REPOSITORIES:START -->
-_The public repository index will be generated automatically by GitHub Actions._
+_Explore my public repositories on GitHub._
 <!-- PUBLIC_REPOSITORIES:END -->
 
 ## `>_ ENGINEERING PRINCIPLES`
@@ -174,8 +161,8 @@ _The public repository index will be generated automatically by GitHub Actions._
 
 <div align="center">
 
-### `FAIZVOID // BUILD Ãƒâ€šÃ‚Â· SECURE Ãƒâ€šÃ‚Â· INNOVATE`
+### `FAIZVOID // BUILD · SECURE · INNOVATE`
 
-[GitHub](https://github.com/faizvoid) Ãƒâ€šÃ‚Â· [All repositories](https://github.com/faizvoid?tab=repositories)
+[GitHub](https://github.com/faizvoid) · [All repositories](https://github.com/faizvoid?tab=repositories)
 
 </div>
