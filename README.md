@@ -1,168 +1,177 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Midnight Blue and Dark Emerald glossy header background"/>
+<img src="./assets/header.svg" width="100%" alt="FAIZVOID animated ocean header"/>
+
+</div>
+
+<div align="center">
+
+<img src="./assets/card-identity.svg" width="100%" alt="FAIZVOID identity card"/>
 
 </div>
 
 ---
-## `>_ SYSTEM OVERVIEW`
+
+<div align="center">
+
+<img src="./assets/card-web.svg" width="49%" alt="Web engineering card"/>
+<img src="./assets/card-backend.svg" width="49%" alt="Backend systems card"/>
+<img src="./assets/card-ai.svg" width="49%" alt="AI development card"/>
+<img src="./assets/card-security.svg" width="49%" alt="Security mindset card"/>
+
+</div>
+
+---
+
+## `// LIVE TELEMETRY`
 
 <table>
 <tr>
-<td width="58%" valign="top">
-
-**Hello, I'm Faizan.**
-
-I build practical software, modern web experiences, backend systems, and AI-powered tools. I enjoy working across the stack, from user interfaces to application logic and APIs.
-
-I also maintain an interest in cybersecurity and responsible security practices, bringing a security-conscious mindset to the software I build.
-
-**Current focus:** Web engineering | Backend development | AI tools | Security fundamentals
-
+<td width="50%" align="center">
+<img src="https://github-stats-extended-lake-three.vercel.app/api?username=faizvoid&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=A78BFA" width="100%" alt="GitHub statistics"/>
 </td>
-<td width="42%" valign="top">
-
-<pre>
-+--------------------------------+
-| FAIZVOID / PROFILE             |
-|                                |
-| ID       faizvoid              |
-| DOMAIN   Software              |
-| FOCUS    Web + Backend         |
-| MINDSET  Security-aware        |
-| STATUS   Building              |
-|                                |
-+--------------------------------+
-</pre>
-
+<td width="50%" align="center">
+<img src="https://github-stats-extended-lake-three.vercel.app/api/top-langs?username=faizvoid&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&langs_count=8" width="100%" alt="Language statistics"/>
 </td>
 </tr>
+<tr><td colspan="2" align="center">
+<img src="https://streak-stats.demolab.com?user=faizvoid&theme=dark&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE" width="90%" alt="GitHub streak"/>
+</td></tr>
+</table>
+
+---
+
+## `// CONTRIBUTION INTELLIGENCE`
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=faizvoid&theme=github_dark" width="100%" alt="GitHub profile contribution summary"/>
+
+<a href="https://github.com/faizvoid?tab=overview">OPEN CONTRIBUTION HISTORY ↗</a>
+
+</div>
+
+---
+
+## `// LIVE EVENT STREAM`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffaizvoid%2Fevents%2Fpublic&query=%24%5B0%5D.type&label=LATEST%20PUBLIC%20EVENT&color=22D3EE&labelColor=0D1117&style=for-the-badge&logo=github" alt="Latest public event"/>
+
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffaizvoid%2Fevents%2Fpublic&query=%24%5B0%5D.repo.name&label=LATEST%20ACTIVE%20REPOSITORY&color=087653&labelColor=0D1117&style=for-the-badge&logo=git" alt="Latest active repository"/>
+
+</div>
+
+---
+
+## `// ENGINEERING TOOLKIT`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,react,vite,tailwind,nodejs,express,flask,sqlite,git,github,vscode&theme=dark" width="100%" alt="Technology toolkit"/>
+
+</div>
+
+---
+
+## `// PROJECT DATABASE`
+
+<table>
+<tr><td width="50%" valign="top">
+<a href="https://github.com/faizvoid/JarvisAI">
+<img src="https://img.shields.io/badge/JARVIS%20AI-0D1722?style=for-the-badge&labelColor=087653&color=0D1722" alt="JARVIS AI"/>
+</a>
+<br/>
+<sub>Personal AI assistant</sub>
+<br/>
+<sub>MODULE 01 / PYTHON</sub>
+<br/>
+<a href="https://github.com/faizvoid/JarvisAI">OPEN REPOSITORY ↗</a>
+</td><td width="50%" valign="top">
+<a href="https://github.com/faizvoid/launchkit-saas-template">
+<img src="https://img.shields.io/badge/LAUNCHKIT-0D1722?style=for-the-badge&labelColor=087653&color=0D1722" alt="LAUNCHKIT"/>
+</a>
+<br/>
+<sub>Responsive SaaS landing page</sub>
+<br/>
+<sub>MODULE 02 / HTML · CSS · JS</sub>
+<br/>
+<a href="https://github.com/faizvoid/launchkit-saas-template">OPEN REPOSITORY ↗</a>
+</td></tr>
+<tr><td width="50%" valign="top">
+<a href="https://github.com/faizvoid/task-management-api">
+<img src="https://img.shields.io/badge/TASK%20MANAGEMENT%20API-0D1722?style=for-the-badge&labelColor=087653&color=0D1722" alt="TASK MANAGEMENT API"/>
+</a>
+<br/>
+<sub>REST API · CRUD · SQLite</sub>
+<br/>
+<sub>MODULE 03 / PYTHON · FLASK</sub>
+<br/>
+<a href="https://github.com/faizvoid/task-management-api">OPEN REPOSITORY ↗</a>
+</td><td width="50%" valign="top">
+<a href="https://github.com/faizvoid/romantic-bouquet">
+<img src="https://img.shields.io/badge/ROMANTIC%20BOUQUET-0D1722?style=for-the-badge&labelColor=087653&color=0D1722" alt="ROMANTIC BOUQUET"/>
+</a>
+<br/>
+<sub>Interactive surprise experience</sub>
+<br/>
+<sub>MODULE 04 / TYPESCRIPT</sub>
+<br/>
+<a href="https://github.com/faizvoid/romantic-bouquet">OPEN REPOSITORY ↗</a>
+</td></tr>
+<tr><td width="50%" valign="top">
+<a href="https://github.com/faizvoid/Royal-Bites">
+<img src="https://img.shields.io/badge/ROYAL%20BITES-0D1722?style=for-the-badge&labelColor=087653&color=0D1722" alt="ROYAL BITES"/>
+</a>
+<br/>
+<sub>Web development project</sub>
+<br/>
+<sub>MODULE 05 / HTML · CSS · JS</sub>
+<br/>
+<a href="https://github.com/faizvoid/Royal-Bites">OPEN REPOSITORY ↗</a>
+</td><td width="50%" valign="top">
+<a href="https://github.com/faizvoid/birthday_v2">
+<img src="https://img.shields.io/badge/BIRTHDAY%20V2-0D1722?style=for-the-badge&labelColor=087653&color=0D1722" alt="BIRTHDAY V2"/>
+</a>
+<br/>
+<sub>Creative browser experience</sub>
+<br/>
+<sub>MODULE 06 / JAVASCRIPT</sub>
+<br/>
+<a href="https://github.com/faizvoid/birthday_v2">OPEN REPOSITORY ↗</a>
+</td></tr>
+<tr><td width="50%" valign="top">
+<a href="https://github.com/faizvoid/Insta-phish">
+<img src="https://img.shields.io/badge/INSTA-PHISH-0D1722?style=for-the-badge&labelColor=087653&color=0D1722" alt="INSTA-PHISH"/>
+</a>
+<br/>
+<sub>Repository review pending</sub>
+<br/>
+<sub>MODULE 07 / SCOPE UNVERIFIED</sub>
+<br/>
+<a href="https://github.com/faizvoid/Insta-phish">OPEN REPOSITORY ↗</a>
+</td><td width="50%"></td></tr>
+
 </table>
 
 <div align="center">
-
-**I build for the web and think like an attacker, so what I build holds up.**
-
-</div>
-## `>_ LIVE TELEMETRY`
-
-<div align="center">
-
-<sub>REPOSITORY METRICS / LANGUAGE DISTRIBUTION / CONTRIBUTION CONSISTENCY</sub>
-
-<br/><br/>
-
-<a href="https://github.com/faizvoid">
-  <img src="https://github-stats-extended-lake-three.vercel.app/api?username=faizvoid&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=A78BFA" width="49%" alt="GitHub repository and contribution statistics"/>
-</a><a href="https://github.com/faizvoid?tab=repositories">
-  <img src="https://github-stats-extended-lake-three.vercel.app/api/top-langs?username=faizvoid&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&langs_count=8" width="49%" alt="Most-used programming languages"/>
+<a href="https://github.com/faizvoid?tab=repositories">
+<img src="https://img.shields.io/badge/ACCESS_ALL_REPOSITORIES-087653?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<br/><br/>
-
-<a href="https://github.com/faizvoid">
-  <img src="https://streak-stats.demolab.com?user=faizvoid&theme=dark&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE" width="85%" alt="GitHub contribution streak"/>
-</a>
-
-<br/>
-
-<sub>LIVE DATA · EXTERNAL SERVICE RENDERING · REFRESH AVAILABILITY MAY VARY</sub>
-
 </div>
-## `>_ CONTRIBUTION ACTIVITY`
-
-<p align="center">
-  <strong>A RECORD OF CONSISTENCY, PROGRESS AND CONTINUOUS BUILDING</strong>
-  <br/><br/>
-  <a href="https://github.com/faizvoid?tab=overview">
-    <img src="https://img.shields.io/badge/VIEW_LIVE_CONTRIBUTION_HISTORY-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE&labelColor=0D1117" alt="View GitHub contribution history"/>
-  </a>
-  <br/><br/>
-  <sub>LIVE CONTRIBUTION CALENDAR · UPDATED BY GITHUB</sub>
-</p>
-
-## `>_ RECENT ACTIVITY`
-
-<div align="center">
-
-<sub>FAIZVOID / PUBLIC EVENT STREAM</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffaizvoid%2Fevents%2Fpublic&query=%24%5B0%5D.type&label=LATEST%20PUBLIC%20EVENT&color=22D3EE&labelColor=0D1117&style=for-the-badge&logo=github&logoColor=white" alt="Latest public GitHub event"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffaizvoid%2Fevents%2Fpublic&query=%24%5B0%5D.repo.name&label=LATEST%20ACTIVE%20REPOSITORY&color=087653&labelColor=0D1117&style=for-the-badge&logo=git&logoColor=white" alt="Repository associated with the latest public event"/>
-
-<br/><br/>
-
-<a href="https://github.com/faizvoid?tab=overview">
-  <img src="https://img.shields.io/badge/OPEN%20GITHUB%20PROFILE-VIEW%20ACTIVITY-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE&labelColor=0D1117" alt="View GitHub profile and activity"/>
-</a>
-
-<br/><br/>
-
-<sub>PUBLIC EVENTS ONLY · DYNAMIC API DATA · CACHE DEPENDENT</sub>
-
-</div>
-## `>_ ENGINEERING TOOLKIT`
-
-<div align="center">
-
-**LANGUAGES**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**FRAMEWORKS & TOOLS**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-## `>_ PROJECT DIRECTORY`
-
-Selected projects that represent my work, experiments and ongoing development.
-
-| Project | Description | Stack |
-|---|---|---|
-| [JarvisAI](https://github.com/faizvoid/JarvisAI) | Personal AI assistant project | Python |
-| [LaunchKit](https://github.com/faizvoid/launchkit-saas-template) | Responsive SaaS landing-page template | HTML · CSS · JavaScript |
-| [Task Management API](https://github.com/faizvoid/task-management-api) | REST API with CRUD, validation and SQLite | Python · Flask · SQLite |
-| [Romantic Bouquet](https://github.com/faizvoid/romantic-bouquet) · [Live](https://replit.com/@faizanehtesham/Romantic-Bouquet-Surprise) | Cinematic interactive surprise website | TypeScript |
-| [Royal Bites](https://github.com/faizvoid/Royal-Bites) | Web development project | HTML · CSS · JavaScript |
-| [Birthday V2](https://github.com/faizvoid/birthday_v2) | Creative browser-based project | JavaScript · HTML · CSS |
-| [Insta-phish](https://github.com/faizvoid/Insta-phish) | Existing repository; purpose and safety scope not yet verified | Review pending |
-
-<!-- PUBLIC_REPOSITORIES:START -->
-_Explore my public repositories on GitHub._
-<!-- PUBLIC_REPOSITORIES:END -->
-
-## `>_ ENGINEERING PRINCIPLES`
-
-- Build useful things and keep learning.
-- Prefer maintainable code and clear interfaces.
-- Understand systems before modifying them.
-- Treat security as part of engineering.
-- Be accurate about what a project does.
 
 ---
 
 <div align="center">
 
-### `FAIZVOID // BUILD · SECURE · INNOVATE`
+<img src="./assets/card-principles.svg" width="100%" alt="Engineering principles"/>
 
-[GitHub](https://github.com/faizvoid) · [All repositories](https://github.com/faizvoid?tab=repositories)
+<sub>UNDERSTAND SYSTEMS · BUILD USEFUL THINGS · ENGINEER RESPONSIBLY</sub>
+
+<br/><br/>
+
+<a href="https://github.com/faizvoid">GITHUB</a> ·
+<a href="https://github.com/faizvoid?tab=repositories">REPOSITORIES</a>
 
 </div>
