@@ -1,96 +1,12 @@
-<svg width="900" height="520" viewBox="0 0 900 520"
-     xmlns="http://www.w3.org/2000/svg">
-
-  <defs>
-    <linearGradient id="frame" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#a855f7"/>
-      <stop offset="50%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#a855f7"/>
-    </linearGradient>
-
-    <linearGradient id="overlay" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#050812" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#050812" stop-opacity="0.65"/>
-    </linearGradient>
-
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <clipPath id="panel">
-      <rect x="3" y="3" width="894" height="514" rx="24"/>
-    </clipPath>
-  </defs>
-
-  <rect width="900" height="520" rx="26" fill="#050812"/>
-
-  <g clip-path="url(#panel)">
-    <image
-      href="hacker.jpg"
-      x="0"
-      y="0"
-      width="900"
-      height="520"
-      preserveAspectRatio="xMidYMid slice"/>
-
-    <rect width="900" height="520" fill="url(#overlay)"/>
-
-    <!-- scan lines -->
-    <g opacity="0.12" stroke="#22d3ee">
-      <path d="M0 80H900"/>
-      <path d="M0 160H900"/>
-      <path d="M0 240H900"/>
-      <path d="M0 320H900"/>
-      <path d="M0 400H900"/>
-      <path d="M0 480H900"/>
-    </g>
-
-    <!-- cyber grid -->
-    <g opacity="0.08" stroke="#a855f7">
-      <path d="M100 0V520"/>
-      <path d="M200 0V520"/>
-      <path d="M300 0V520"/>
-      <path d="M400 0V520"/>
-      <path d="M500 0V520"/>
-      <path d="M600 0V520"/>
-      <path d="M700 0V520"/>
-      <path d="M800 0V520"/>
-    </g>
-  </g>
-
-  <rect x="3" y="3" width="894" height="514"
-        rx="24"
-        fill="none"
-        stroke="url(#frame)"
-        stroke-width="3"
-        filter="url(#glow)"/>
-
-  <rect x="28" y="28" width="175" height="38"
-        rx="19"
-        fill="#050812"
-        fill-opacity="0.85"
-        stroke="#22d3ee"
-        stroke-width="1"/>
-
-  <circle cx="50" cy="47" r="5" fill="#22d3ee"/>
-
-  <text x="65" y="53"
-        fill="#e2e8f0"
-        font-family="monospace"
-        font-size="15">
-    FAIZVOID // SEC
-  </text>
-
-  <text x="850" y="485"
-        text-anchor="end"
-        fill="#22d3ee"
-        font-family="monospace"
-        font-size="14"
-        opacity="0.9">
-    ACCESS_GRANTED
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="t d">
+<title id="t">FAIZVOID engineering focus</title><desc id="d">A neon cyberpunk engineering dashboard with three focus areas: build, secure, innovate.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070B16"/><stop offset=".55" stop-color="#10142A"/><stop offset="1" stop-color="#090817"/></linearGradient><linearGradient id="edge"><stop stop-color="#00E5FF"/><stop offset=".52" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FF2E97"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="2" y="2" width="1196" height="246" rx="18" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<g opacity=".18" stroke="#38BDF8"><path d="M30 50H1170M30 100H1170M30 150H1170M30 200H1170"/><path d="M150 20V230M300 20V230M450 20V230M600 20V230M750 20V230M900 20V230M1050 20V230"/></g>
+<text x="55" y="55" fill="#67E8F9" font-family="monospace" font-size="15">FAIZVOID // ENGINEERING SYSTEMS</text>
+<text x="55" y="112" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="39" font-weight="700">BUILD WITH PURPOSE.</text>
+<text x="55" y="157" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="30" font-weight="700">ENGINEER WITH PRECISION.</text>
+<text x="55" y="202" fill="#94A3B8" font-family="monospace" font-size="16">WEB DEVELOPMENT  /  BACKEND SYSTEMS  /  SECURITY MINDED</text>
+<g transform="translate(850 48)" filter="url(#glow)"><path d="M0 22L80 0L160 22V122L80 146L0 122Z" fill="#0B1224" stroke="#22D3EE" stroke-width="2"/><path d="M38 58L62 80L38 102M122 58L98 80L122 102M92 49L72 111" fill="none" stroke="#22D3EE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="80" cy="73" r="92" fill="none" stroke="#A78BFA" stroke-dasharray="5 10" opacity=".8"/></g>
+<g font-family="monospace" font-size="14" font-weight="700"><rect x="850" y="210" width="88" height="25" rx="12" fill="#082D3A" stroke="#22D3EE"/><text x="894" y="227" text-anchor="middle" fill="#67E8F9">BUILD</text><rect x="950" y="210" width="88" height="25" rx="12" fill="#25143E" stroke="#A78BFA"/><text x="994" y="227" text-anchor="middle" fill="#C4B5FD">SECURE</text><rect x="1050" y="210" width="100" height="25" rx="12" fill="#35132B" stroke="#F472B6"/><text x="1100" y="227" text-anchor="middle" fill="#F9A8D4">INNOVATE</text></g>
 </svg>
