@@ -48,15 +48,15 @@ My work focuses on understanding how systems operate, solving problems through c
 
 <div align="center">
 
-<img src="https://github-stats-extended-lake-three.vercel.app/api?username=faizvoid&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=E62429&text_color=C9D1D9&icon_color=0866C6" width="140%" alt="GitHub statistics"/>
+
 
 <br/>
 
-<img src="https://github-stats-extended-lake-three.vercel.app/api/top-langs?username=faizvoid&layout=compact&hide_border=true&bg_color=0D1117&title_color=E62429&text_color=C9D1D9&langs_count=8" width="140%" alt="Most used programming languages"/>
+
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=faizvoid&theme=dark&hide_border=true&background=0D1117&ring=E62429&fire=0866C6&currStreakLabel=E62429" width="140%" alt="GitHub contribution streak"/>
+
 
 </div>
 
