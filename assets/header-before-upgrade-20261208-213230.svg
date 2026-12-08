@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#08090b"/><stop offset=".48" stop-color="#3a080d"/><stop offset="1" stop-color="#100609"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop stop-color="#8c1820" stop-opacity=".65"/><stop offset="1" stop-color="#26070b" stop-opacity="0"/></radialGradient>
+  <radialGradient id="body"><stop stop-color="#51545a"/><stop offset=".35" stop-color="#17191d"/><stop offset=".8" stop-color="#050608"/><stop offset="1" stop-color="#000"/></radialGradient>
+  <linearGradient id="leg" x2=".8" y2="1"><stop stop-color="#777b80"/><stop offset=".18" stop-color="#171a1e"/><stop offset=".55" stop-color="#020304"/><stop offset=".85" stop-color="#25282d"/><stop offset="1" stop-color="#050506"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="12"/><feColorMatrix values="0 0 0 0 .3 0 0 0 0 0 0 0 0 0 0 0 0 0 .13 0"/></filter>
+</defs>
+
+<rect width="1200" height="360" fill="url(#bg)"/>
+<ellipse cx="900" cy="175" rx="520" ry="300" fill="url(#glow)"/>
+<rect width="1200" height="360" filter="url(#grain)" opacity=".22"/>
+
+<g fill="none" stroke="#a8797b" stroke-width="1" opacity=".35">
+  <path d="M900 175 L620 -20 M900 175 L740 -40 M900 175 L900 -50 M900 175 L1080 -30 M900 175 L1280 20 M900 175 L1250 180 M900 175 L1200 390 M900 175 L1030 420 M900 175 L850 420 M900 175 L650 390 M900 175 L520 220 M900 175 L540 80"/>
+  <path d="M620 -20 Q760 70 900 175 Q1040 80 1280 20 M740 -40 Q810 80 900 175 Q1010 90 1080 -30 M900 -50 Q900 65 900 175 Q900 280 850 420"/>
+  <path d="M520 80 Q700 130 900 175 Q1080 220 1250 180 M540 220 Q720 190 900 175 Q1080 160 1200 390"/>
+  <path d="M650 390 Q780 270 900 175 Q1020 270 1030 420 M620 50 Q770 120 900 175 Q1030 230 1180 280"/>
+  <path d="M690 -10 Q800 100 900 175 Q1000 250 1100 370 M780 -30 Q840 90 900 175 Q960 260 970 390"/>
+  <path d="M520 160 Q720 160 900 175 Q1080 190 1260 130"/>
+</g>
+
+<ellipse cx="890" cy="210" rx="230" ry="115" fill="#000" opacity=".65" filter="url(#shadow)"/>
+
+<g fill="none" stroke="url(#leg)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M835 157 Q760 115 720 55 Q695 22 665 5"/>
+  <path d="M855 151 Q815 85 805 35 Q800 5 785 -10"/>
+  <path d="M925 151 Q965 85 975 35 Q980 5 995 -10"/>
+  <path d="M945 157 Q1020 115 1060 55 Q1085 22 1115 5"/>
+  <path d="M835 205 Q755 210 700 255 Q665 285 630 340"/>
+  <path d="M855 220 Q815 260 810 300 Q805 335 790 375"/>
+  <path d="M925 220 Q965 260 970 300 Q975 335 990 375"/>
+  <path d="M945 205 Q1025 210 1080 255 Q1115 285 1150 340"/>
+</g>
+
+<g fill="none" stroke="#92969a" stroke-width="2.3" opacity=".42" stroke-linecap="round">
+  <path d="M835 157 Q760 115 720 55 L665 5 M855 151 Q815 85 805 35 M925 151 Q965 85 975 35 M945 157 Q1020 115 1060 55 L1115 5"/>
+  <path d="M835 205 Q755 210 700 255 L630 340 M855 220 Q815 260 810 300 M925 220 Q965 260 970 300 M945 205 Q1025 210 1080 255 L1150 340"/>
+</g>
+
+<ellipse cx="890" cy="230" rx="62" ry="77" fill="url(#body)" stroke="#45484c" stroke-width="2"/>
+<ellipse cx="890" cy="139" rx="44" ry="43" fill="url(#body)" stroke="#55585c" stroke-width="2"/>
+<ellipse cx="875" cy="115" rx="11" ry="5" fill="#a4a6a8" opacity=".17"/>
+<ellipse cx="875" cy="206" rx="25" ry="10" fill="#aeb0b2" opacity=".13"/>
+
+<g fill="#090a0c" stroke="#8b8e92" stroke-width="2">
+  <ellipse cx="875" cy="132" rx="8" ry="12"/>
+  <ellipse cx="905" cy="132" rx="8" ry="12"/>
+</g>
+
+<path d="M855 220 Q865 190 884 184 M865 260 Q890 278 915 260" fill="none" stroke="#777b80" stroke-width="3" opacity=".2"/>
+
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="58" y="100" fill="#d6aeb1" font-size="13" letter-spacing="5">THE DIGITAL UNIVERSE</text>
+  <text x="54" y="157" fill="#f4f5f7" font-size="58" font-weight="900" letter-spacing="2">FAIZVOID</text>
+  <path d="M58 174 H340" stroke="#e62429" stroke-width="3"/>
+  <text x="60" y="207" fill="#e1d5d6" font-size="15" letter-spacing="1.5">EXPLORING TECHNOLOGY, ONE IDEA AT A TIME.</text>
+  <text x="60" y="248" fill="#9c777b" font-size="10" letter-spacing="3">CODE / CREATE / INNOVATE</text>
+</g>
+<rect x="1" y="1" width="1198" height="358" fill="none" stroke="#6e3036" stroke-opacity=".55"/>
+</svg>

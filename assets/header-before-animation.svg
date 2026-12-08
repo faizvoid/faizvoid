@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#031329"/>
+      <stop offset="48%" stop-color="#03251F"/>
+      <stop offset="100%" stop-color="#064638"/>
+    </linearGradient>
+    <radialGradient id="blueGlow">
+      <stop offset="0%" stop-color="#0B3764" stop-opacity=".75"/>
+      <stop offset="100%" stop-color="#031329" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="greenGlow">
+      <stop offset="0%" stop-color="#087653" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#064638" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blueGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A3760" stop-opacity=".05"/>
+      <stop offset="50%" stop-color="#12518A" stop-opacity=".65"/>
+      <stop offset="100%" stop-color="#031329" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="greenGlass" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#064638" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#087653" stop-opacity=".65"/>
+      <stop offset="100%" stop-color="#064638" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="blueEdge">
+      <stop offset="0%" stop-color="#031329" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#1672B5" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#031329" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="greenEdge">
+      <stop offset="0%" stop-color="#064638" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#12A477" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#064638" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#base)"/>
+  <ellipse cx="100" cy="35" rx="470" ry="260" fill="url(#blueGlow)"/>
+  <ellipse cx="1110" cy="330" rx="480" ry="280" fill="url(#greenGlow)"/>
+
+  <path d="M-100 245 C170 190 240 35 510 -35 C300 125 240 240 -100 310Z"
+        fill="url(#blueGlass)"/>
+  <path d="M-80 250 C180 195 280 40 540 -30"
+        fill="none" stroke="url(#blueEdge)" stroke-width="3"/>
+
+  <path d="M700 410 C900 250 1020 90 1300 55 L1300 260
+           C1090 285 1010 370 850 410Z"
+        fill="url(#greenGlass)"/>
+  <path d="M700 390 C910 260 1040 110 1300 65"
+        fill="none" stroke="url(#greenEdge)" stroke-width="3"/>
+
+  <path d="M-30 330 C270 270 370 90 690 -20"
+        fill="none" stroke="#0B3764" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M590 390 C850 330 1050 210 1230 120"
+        fill="none" stroke="#087653" stroke-opacity=".55" stroke-width="1.5"/>
+
+  <rect x="0" y="0" width="1200" height="360"
+        fill="#020A12" opacity=".22"/>
+</svg>

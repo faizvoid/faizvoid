@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="base" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#031329">
+        <animate attributeName="stop-color" values="#031329;#041B29;#031329" dur="14s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="48%" stop-color="#03251F">
+        <animate attributeName="stop-color" values="#03251F;#04352A;#03251F" dur="14s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#064638">
+        <animate attributeName="stop-color" values="#064638;#07533D;#064638" dur="14s" repeatCount="indefinite"/>
+      </stop>
+      <animate attributeName="x1" values="0%;15%;0%" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;85%;100%" dur="14s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <radialGradient id="blueGlow">
+      <stop offset="0%" stop-color="#0B3764" stop-opacity=".75"/>
+      <stop offset="100%" stop-color="#031329" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="greenGlow">
+      <stop offset="0%" stop-color="#087653" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#064638" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8FFFF0" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#8FFFF0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#B8FFF4" stop-opacity=".22"/>
+      <stop offset="55%" stop-color="#8FFFF0" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#8FFFF0" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%;100%" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;200%" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="blueGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A3760" stop-opacity=".05"/>
+      <stop offset="50%" stop-color="#12518A" stop-opacity=".48"/>
+      <stop offset="100%" stop-color="#031329" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="greenGlass" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#064638" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#087653" stop-opacity=".52"/>
+      <stop offset="100%" stop-color="#064638" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#base)"/>
+
+  <ellipse cx="100" cy="35" rx="470" ry="260" fill="url(#blueGlow)">
+    <animate attributeName="opacity" values=".65;1;.65" dur="7s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="1110" cy="330" rx="480" ry="280" fill="url(#greenGlow)">
+    <animate attributeName="opacity" values=".55;.95;.55" dur="8s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <g>
+    <path d="M-100 245 C170 190 240 35 510 -35 C300 125 240 240 -100 310Z" fill="url(#blueGlass)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;18 5;0 0" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M700 410 C900 250 1020 90 1300 55 L1300 260 C1090 285 1010 370 850 410Z" fill="url(#greenGlass)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-16 -4;0 0" dur="13s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <rect width="1200" height="360" fill="url(#shine)"/>
+  <rect width="1200" height="360" fill="#020A12" opacity=".22"/>
+</svg>

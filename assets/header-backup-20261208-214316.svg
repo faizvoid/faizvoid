@@ -1,0 +1,110 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+ <radialGradient id="bg" cx="76%" cy="48%" r="80%">
+  <stop stop-color="#68151c"/><stop offset=".48" stop-color="#30090e"/><stop offset="1" stop-color="#050810"/>
+ </radialGradient>
+ <radialGradient id="thorax" cx="30%" cy="18%" r="85%">
+  <stop stop-color="#9ba2a8"/><stop offset=".12" stop-color="#444b53"/><stop offset=".42" stop-color="#171c23"/><stop offset=".8" stop-color="#05070b"/><stop offset="1" stop-color="#010204"/>
+ </radialGradient>
+ <radialGradient id="abdomen" cx="32%" cy="18%" r="85%">
+  <stop stop-color="#899198"/><stop offset=".09" stop-color="#424950"/><stop offset=".3" stop-color="#20262d"/><stop offset=".7" stop-color="#080b10"/><stop offset="1" stop-color="#010204"/>
+ </radialGradient>
+ <linearGradient id="limb" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#05070a"/><stop offset=".25" stop-color="#58616a"/><stop offset=".42" stop-color="#151a20"/><stop offset=".75" stop-color="#343b43"/><stop offset="1" stop-color="#010204"/>
+ </linearGradient>
+ <radialGradient id="glow"><stop stop-color="#c52b35" stop-opacity=".42"/><stop offset="1" stop-color="#6b0c16" stop-opacity="0"/></radialGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+ <filter id="texture">
+  <feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" seed="9"/>
+  <feColorMatrix type="saturate" values="0"/>
+  <feComponentTransfer><feFuncA type="table" tableValues="0 .16"/></feComponentTransfer>
+ </filter>
+</defs>
+
+<!-- Background -->
+<rect width="1200" height="320" fill="url(#bg)"/>
+<ellipse cx="930" cy="160" rx="330" ry="230" fill="url(#glow)"/>
+<path d="M0 0H1200V320H0Z" fill="#000" opacity=".15"/>
+
+<!-- Web radial architecture -->
+<g fill="none" stroke="#bca8a6" stroke-opacity=".25" stroke-width="1">
+ <path d="M910 158L690 5M910 158L790 2M910 158L900 0M910 158L1010 2M910 158L1110 5M910 158L1200 30M910 158L1200 100M910 158L1200 160M910 158L1200 230M910 158L1200 300M910 158L1100 318M910 158L1000 318M910 158L900 320M910 158L800 318M910 158L700 318"/>
+ <path d="M680 25Q900 80 1200 25M660 65Q900 120 1200 65M650 108Q900 160 1200 108M650 155Q900 200 1200 155M650 205Q900 245 1200 205M675 260Q900 295 1200 260M700 300Q900 325 1200 300"/>
+ <path d="M740 0Q800 160 740 320M820 0Q865 160 820 320M1000 0Q955 160 1000 320M1090 0Q1030 160 1090 320"/>
+</g>
+<g fill="none" stroke="#e3d4d0" stroke-opacity=".11" stroke-width=".7">
+ <path d="M680 25Q800 40 910 42Q1050 40 1200 25M660 65Q800 85 910 85Q1050 85 1200 65M650 108Q800 130 910 130Q1050 130 1200 108M650 205Q800 225 910 225Q1050 225 1200 205"/>
+</g>
+
+<!-- Spider shadow -->
+<ellipse cx="920" cy="235" rx="170" ry="65" fill="#000" opacity=".85" filter="url(#shadow)"/>
+
+<!-- Eight legs: four on each side -->
+<g id="spider">
+ <g fill="none" stroke="#010205" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M883 135L835 83L785 24"/>
+  <path d="M895 145L870 88L850 25"/>
+  <path d="M879 172L815 145L735 75"/>
+  <path d="M881 190L820 220L740 285"/>
+  <path d="M937 135L985 83L1035 24"/>
+  <path d="M925 145L950 88L970 25"/>
+  <path d="M941 172L1005 145L1085 75"/>
+  <path d="M939 190L1000 220L1080 285"/>
+ </g>
+ <g fill="none" stroke="url(#limb)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M883 135L835 83L785 24"/>
+  <path d="M895 145L870 88L850 25"/>
+  <path d="M879 172L815 145L735 75"/>
+  <path d="M881 190L820 220L740 285"/>
+  <path d="M937 135L985 83L1035 24"/>
+  <path d="M925 145L950 88L970 25"/>
+  <path d="M941 172L1005 145L1085 75"/>
+  <path d="M939 190L1000 220L1080 285"/>
+ </g>
+
+ <!-- Leg highlights -->
+ <g fill="none" stroke="#aeb8c1" stroke-opacity=".42" stroke-width="2.2" stroke-linecap="round">
+  <path d="M883 135L835 83L785 24M895 145L870 88L850 25"/>
+  <path d="M879 172L815 145L735 75M881 190L820 220L740 285"/>
+  <path d="M937 135L985 83L1035 24M925 145L950 88L970 25"/>
+  <path d="M941 172L1005 145L1085 75M939 190L1000 220L1080 285"/>
+ </g>
+
+ <!-- Eight articulated joints -->
+ <g fill="url(#thorax)" stroke="#818b95" stroke-opacity=".55" stroke-width="1.5">
+  <circle cx="835" cy="83" r="8"/><circle cx="870" cy="88" r="8"/>
+  <circle cx="815" cy="145" r="8"/><circle cx="820" cy="220" r="8"/>
+  <circle cx="985" cy="83" r="8"/><circle cx="950" cy="88" r="8"/>
+  <circle cx="1005" cy="145" r="8"/><circle cx="1000" cy="220" r="8"/>
+ </g>
+
+ <!-- Body -->
+ <ellipse cx="910" cy="222" rx="43" ry="57" fill="url(#abdomen)" stroke="#87919a" stroke-opacity=".55" stroke-width="1.5"/>
+ <ellipse cx="897" cy="202" rx="12" ry="24" fill="#aeb8c1" opacity=".09" filter="url(#soft)"/>
+ <path d="M876 211Q910 185 944 211" fill="none" stroke="#c2c9ce" stroke-opacity=".15" stroke-width="2"/>
+ <ellipse cx="910" cy="143" rx="32" ry="35" fill="url(#thorax)" stroke="#9aa3ab" stroke-opacity=".55" stroke-width="1.5"/>
+ <ellipse cx="900" cy="128" rx="13" ry="8" fill="#d5dce1" opacity=".18" filter="url(#soft)"/>
+ <path d="M885 148Q910 160 935 148" fill="none" stroke="#aeb8c1" stroke-opacity=".22"/>
+ <g fill="#030509" stroke="#84909a" stroke-width="1.5">
+  <ellipse cx="896" cy="170" rx="4" ry="6"/><ellipse cx="924" cy="170" rx="4" ry="6"/>
+ </g>
+</g>
+
+<!-- Very subtle motion -->
+<animate xlink:href="#spider" attributeName="opacity" values="1;.96;1" dur="5s" repeatCount="indefinite"/>
+
+<!-- Brand -->
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="55" y="80" fill="#e2c7c7" font-size="10" letter-spacing="4">THE DIGITAL UNIVERSE</text>
+ <text x="52" y="140" fill="#fff" font-size="53" font-weight="900" letter-spacing="1">FAIZVOID</text>
+ <rect x="55" y="155" width="210" height="2" fill="#d22e3b"/>
+ <text x="56" y="188" fill="#eee2e2" font-size="11" letter-spacing=".5">EXPLORING TECHNOLOGY, ONE IDEA AT A TIME.</text>
+ <text x="56" y="224" fill="#bd8588" font-size="9" letter-spacing="3">CODE / CREATE / INNOVATE</text>
+</g>
+
+<!-- Texture and frame -->
+<rect width="1200" height="320" filter="url(#texture)" opacity=".28"/>
+<rect x="1" y="1" width="1198" height="318" fill="none" stroke="#a52b36" stroke-opacity=".5"/>
+</svg>
+

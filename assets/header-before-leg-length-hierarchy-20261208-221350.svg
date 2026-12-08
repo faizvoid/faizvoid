@@ -1,0 +1,406 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 300">
+<defs>
+ <linearGradient id="bg" x2="0.9" y2="1">
+  <stop stop-color="#a81722"/><stop offset=".5" stop-color="#5c0b14"/><stop offset="1" stop-color="#09070b"/>
+ </linearGradient>
+ <radialGradient id="red" cx="78%" cy="42%">
+  <stop stop-color="#e22b36" stop-opacity=".55"/><stop offset="1" stop-color="#600912" stop-opacity="0"/>
+ </radialGradient>
+ <linearGradient id="armor" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="#292a2e"/>
+ <stop offset=".12" stop-color="#101114"/>
+ <stop offset=".28" stop-color="#030304"/>
+ <stop offset=".52" stop-color="#17181c"/>
+ <stop offset=".76" stop-color="#050506"/>
+ <stop offset="1" stop-color="#000000"/>
+</linearGradient>
+ <radialGradient id="head" cx="28%" cy="12%">
+ <stop offset="0" stop-color="#303136"/>
+ <stop offset=".12" stop-color="#111216"/>
+ <stop offset=".32" stop-color="#030304"/>
+ <stop offset=".68" stop-color="#090a0d"/>
+ <stop offset="1" stop-color="#000000"/>
+</radialGradient>
+ <radialGradient id="abdomen" cx="30%" cy="12%">
+ <stop offset="0" stop-color="#292a2e"/>
+ <stop offset=".12" stop-color="#0c0d10"/>
+ <stop offset=".38" stop-color="#020203"/>
+ <stop offset=".72" stop-color="#090a0d"/>
+ <stop offset="1" stop-color="#000000"/>
+</radialGradient>
+ <linearGradient id="leg" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="#000000"/>
+ <stop offset=".16" stop-color="#242529"/>
+ <stop offset=".30" stop-color="#050506"/>
+ <stop offset=".46" stop-color="#303136"/>
+ <stop offset=".58" stop-color="#08090b"/>
+ <stop offset=".82" stop-color="#111216"/>
+ <stop offset="1" stop-color="#000000"/>
+</linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+ <filter id="texture">
+  <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3"/>
+  <feColorMatrix type="saturate" values="0"/>
+  <feComponentTransfer><feFuncA type="table" tableValues="0 .13"/></feComponentTransfer>
+ </filter>
+ <linearGradient id="banner-gloss" x1="0" y1="0" x2=".15" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity=".20"/>
+  <stop offset=".16" stop-color="#ffffff" stop-opacity=".035"/>
+  <stop offset=".48" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset=".82" stop-color="#ff263b" stop-opacity=".045"/>
+  <stop offset="1" stop-color="#000000" stop-opacity=".22"/>
+ </linearGradient>
+ <radialGradient id="banner-reflection" cx="48%" cy="0%" r="85%">
+  <stop stop-color="#ffffff" stop-opacity=".13"/>
+  <stop offset=".48" stop-color="#ffb4b8" stop-opacity=".025"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+ </radialGradient>
+ <linearGradient id="premium-gloss-gradient" x1="0" y1="0" x2="0.12" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity=".24"/>
+  <stop offset=".08" stop-color="#ffffff" stop-opacity=".09"/>
+  <stop offset=".20" stop-color="#ffb8bd" stop-opacity=".035"/>
+  <stop offset=".43" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset=".70" stop-color="#ff263f" stop-opacity=".045"/>
+  <stop offset=".90" stop-color="#050207" stop-opacity=".10"/>
+  <stop offset="1" stop-color="#000000" stop-opacity=".28"/>
+ </linearGradient>
+ <linearGradient id="gloss-reflection" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset=".35" stop-color="#ffffff" stop-opacity=".035"/>
+  <stop offset=".50" stop-color="#ffffff" stop-opacity=".12"/>
+  <stop offset=".65" stop-color="#ffffff" stop-opacity=".035"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+ </linearGradient>
+ <linearGradient id="glass-shine-band" x1="0" y1="0" x2="0.85" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity=".25"/>
+  <stop offset=".18" stop-color="#ffffff" stop-opacity=".08"/>
+  <stop offset=".38" stop-color="#ffffff" stop-opacity=".015"/>
+  <stop offset=".58" stop-color="#ffffff" stop-opacity=".10"/>
+  <stop offset=".72" stop-color="#ffffff" stop-opacity=".015"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+ </linearGradient>
+ <linearGradient id="glass-top-reflection" x1="0" y1="0" x2="0" y2="1">
+  <stop stop-color="#ffffff" stop-opacity=".28"/>
+  <stop offset=".35" stop-color="#ffffff" stop-opacity=".07"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+ </linearGradient>
+ <linearGradient id="glass-light-streak" x1="0" y1="0" x2="1" y2=".15">
+  <stop stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset=".48" stop-color="#ffffff" stop-opacity=".22"/>
+  <stop offset=".53" stop-color="#ffffff" stop-opacity=".32"/>
+  <stop offset=".58" stop-color="#ffffff" stop-opacity=".12"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+ </linearGradient>
+ <linearGradient id="dark-ruby-base" x1="0" y1="0" x2="0.2" y2="1">
+  <stop offset="0" stop-color="#a20b20" stop-opacity=".28"/>
+  <stop offset=".18" stop-color="#e31332" stop-opacity=".20"/>
+  <stop offset=".42" stop-color="#4b0010" stop-opacity=".08"/>
+  <stop offset=".68" stop-color="#bd0927" stop-opacity=".20"/>
+  <stop offset="1" stop-color="#160006" stop-opacity=".48"/>
+ </linearGradient>
+ <linearGradient id="ruby-gloss-band" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ff304b" stop-opacity=".48"/>
+  <stop offset=".12" stop-color="#e30c30" stop-opacity=".30"/>
+  <stop offset=".35" stop-color="#8d001b" stop-opacity=".06"/>
+  <stop offset=".55" stop-color="#f21b3b" stop-opacity=".22"/>
+  <stop offset=".78" stop-color="#710016" stop-opacity=".08"/>
+  <stop offset="1" stop-color="#260008" stop-opacity=".35"/>
+ </linearGradient>
+ <linearGradient id="ruby-light-streak" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#a50020" stop-opacity="0"/>
+  <stop offset=".35" stop-color="#e50932" stop-opacity=".20"/>
+  <stop offset=".50" stop-color="#ff2947" stop-opacity=".48"/>
+  <stop offset=".65" stop-color="#d4072b" stop-opacity=".20"/>
+  <stop offset="1" stop-color="#800018" stop-opacity="0"/>
+ </linearGradient>
+ <linearGradient id="deep-ruby-gloss" x1="0" y1="0" x2="0.1" y2="1">
+  <stop offset="0" stop-color="#ff2948" stop-opacity=".55"/>
+  <stop offset=".12" stop-color="#e20c32" stop-opacity=".32"/>
+  <stop offset=".30" stop-color="#7c001b" stop-opacity=".08"/>
+  <stop offset=".52" stop-color="#ed123b" stop-opacity=".24"/>
+  <stop offset=".76" stop-color="#690015" stop-opacity=".12"/>
+  <stop offset="1" stop-color="#180006" stop-opacity=".48"/>
+ </linearGradient>
+
+ <linearGradient id="crimson-reflection" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ff405a" stop-opacity=".55"/>
+  <stop offset=".25" stop-color="#ed1238" stop-opacity=".28"/>
+  <stop offset="1" stop-color="#a00025" stop-opacity="0"/>
+ </linearGradient>
+
+ <linearGradient id="ruby-sheen" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#b5002b" stop-opacity="0"/>
+  <stop offset=".35" stop-color="#ed123b" stop-opacity=".24"/>
+  <stop offset=".5" stop-color="#ff2349" stop-opacity=".48"/>
+  <stop offset=".65" stop-color="#df092f" stop-opacity=".24"/>
+  <stop offset="1" stop-color="#870019" stop-opacity="0"/>
+ </linearGradient>
+</defs>
+
+<!-- Background -->
+<rect width="1200" height="300" fill="url(#bg)"/>
+<rect width="1200" height="300" fill="url(#red)"/>
+
+<!-- Full-banner spiderweb extension -->
+<g id="full-banner-web" fill="none" stroke-linecap="round" pointer-events="none">
+
+ <!-- Fine radial silk strands spanning the full canvas -->
+ <g stroke="#21070d" stroke-width="1.5" opacity=".48">
+  <path d="M570 150L0 0 M570 150L150 0 M570 150L300 0 M570 150L450 0 M570 150L600 0 M570 150L750 0 M570 150L900 0 M570 150L1050 0 M570 150L1200 0"/>
+  <path d="M570 150L0 75 M570 150L0 150 M570 150L0 225 M570 150L0 300"/>
+  <path d="M570 150L150 300 M570 150L300 300 M570 150L450 300 M570 150L600 300 M570 150L750 300 M570 150L900 300 M570 150L1050 300 M570 150L1200 300"/>
+  <path d="M570 150L1200 75 M570 150L1200 150 M570 150L1200 225"/>
+ </g>
+
+ <!-- Large curved web rings -->
+ <g stroke="#310b14" stroke-width="1.5" opacity=".48">
+  <path d="M0 8 Q285 95 570 78 Q885 55 1200 8"/>
+  <path d="M0 42 Q285 118 570 108 Q885 88 1200 42"/>
+  <path d="M0 82 Q285 143 570 138 Q885 125 1200 82"/>
+  <path d="M0 122 Q285 164 570 165 Q885 164 1200 122"/>
+  <path d="M0 178 Q285 190 570 190 Q885 205 1200 178"/>
+  <path d="M0 220 Q285 225 570 220 Q885 245 1200 220"/>
+  <path d="M0 260 Q285 255 570 252 Q885 282 1200 260"/>
+  <path d="M0 292 Q285 280 570 285 Q885 310 1200 292"/>
+ </g>
+
+ <!-- Delicate reflective silk -->
+ <g stroke="#f2a0a5" stroke-width=".8" opacity=".19">
+  <path d="M0 8 Q285 95 570 78 Q885 55 1200 8"/>
+  <path d="M0 42 Q285 118 570 108 Q885 88 1200 42"/>
+  <path d="M0 82 Q285 143 570 138 Q885 125 1200 82"/>
+  <path d="M0 122 Q285 164 570 165 Q885 164 1200 122"/>
+  <path d="M0 178 Q285 190 570 190 Q885 205 1200 178"/>
+  <path d="M0 220 Q285 225 570 220 Q885 245 1200 220"/>
+ </g>
+</g>
+<!-- Irregular crimson web -->
+<g fill="none" stroke="#260a0e" stroke-width="2" opacity=".7">
+ <path d="M920 150L700 0M920 150L790 0M920 150L900 0M920 150L1010 0M920 150L1120 0M920 150L1200 25M920 150L1200 90M920 150L1200 155M920 150L1200 230M920 150L1200 300M920 150L1100 300M920 150L1000 300M920 150L900 300M920 150L800 300M920 150L690 300"/>
+ <path d="M680 25Q790 80 920 70Q1060 60 1200 25M660 65Q790 120 920 110Q1060 100 1200 65M650 110Q790 155 920 150Q1060 145 1200 110M650 200Q790 225 920 220Q1060 215 1200 200M680 260Q790 280 920 275Q1060 270 1200 260"/>
+</g>
+<g fill="none" stroke="#e4a5a4" stroke-width="1" opacity=".22">
+ <path d="M680 25Q790 80 920 70Q1060 60 1200 25M660 65Q790 120 920 110Q1060 100 1200 65M650 110Q790 155 920 150Q1060 145 1200 110M650 200Q790 225 920 220Q1060 215 1200 200"/>
+ <path d="M740 0Q810 150 740 300M820 0Q870 150 820 300M1010 0Q960 150 1010 300M1100 0Q1030 150 1100 300"/>
+</g>
+
+<!-- Premium layered spiderweb -->
+<g id="premium-spiderweb" fill="none" stroke-linecap="round">
+
+ <!-- Main radial silk strands -->
+ <g stroke="#16090d" stroke-width="2" opacity=".75">
+  <path d="M910 150L610 0 M910 150L700 0 M910 150L790 0 M910 150L880 0 M910 150L970 0 M910 150L1060 0 M910 150L1150 0 M910 150L1200 45"/>
+  <path d="M910 150L610 65 M910 150L610 125 M910 150L610 190 M910 150L610 260 M910 150L650 300"/>
+  <path d="M910 150L1200 110 M910 150L1200 175 M910 150L1200 245 M910 150L1150 300"/>
+  <path d="M910 150L700 300 M910 150L790 300 M910 150L880 300 M910 150L970 300 M910 150L1060 300"/>
+ </g>
+
+ <!-- Curved concentric web rings -->
+ <g stroke="#241014" stroke-width="2" opacity=".8">
+  <path d="M700 12 Q910 75 1200 12"/>
+  <path d="M665 40 Q910 105 1200 40"/>
+  <path d="M635 75 Q910 135 1200 75"/>
+  <path d="M620 112 Q910 165 1200 112"/>
+  <path d="M615 155 Q910 195 1200 155"/>
+  <path d="M630 200 Q910 235 1200 200"/>
+  <path d="M665 245 Q910 275 1200 245"/>
+  <path d="M710 285 Q910 310 1200 285"/>
+ </g>
+
+ <!-- Fine silver-red silk highlights -->
+ <g stroke="#e6a6a3" stroke-width=".8" opacity=".24">
+  <path d="M700 12 Q910 75 1200 12"/>
+  <path d="M665 40 Q910 105 1200 40"/>
+  <path d="M635 75 Q910 135 1200 75"/>
+  <path d="M620 112 Q910 165 1200 112"/>
+  <path d="M615 155 Q910 195 1200 155"/>
+  <path d="M630 200 Q910 235 1200 200"/>
+  <path d="M665 245 Q910 275 1200 245"/>
+ </g>
+
+ <!-- Left-side subtle web strands -->
+ <g stroke="#d18a8d" stroke-width="1" opacity=".12">
+  <path d="M0 0L500 150L0 300"/>
+  <path d="M0 65L500 150L0 235"/>
+  <path d="M100 0L500 150L100 300"/>
+  <path d="M250 0L500 150L250 300"/>
+  <path d="M0 75Q250 100 500 75"/>
+  <path d="M0 150Q250 175 500 150"/>
+  <path d="M0 225Q250 250 500 225"/>
+ </g>
+
+</g>
+<!-- Spider shadow -->
+<ellipse cx="925" cy="220" rx="155" ry="60" fill="#000" opacity=".8" filter="url(#shadow)"/>
+
+<!-- 12 angular, segmented spider legs -->
+<g transform="translate(202.4 33) scale(0.78)">
+<!-- Red lacquer gloss: background layer only -->
+<g id="red-lacquer-background-gloss" pointer-events="none">
+ <rect width="1200" height="300" fill="url(#deep-ruby-gloss)"/>
+
+ <path d="M0 8 Q600 48 1200 8 L1200 58 Q600 88 0 58Z"
+       fill="url(#crimson-reflection)" opacity=".9"/>
+
+ <path d="M0 105 Q600 76 1200 105 L1200 128 Q600 103 0 128Z"
+       fill="url(#ruby-sheen)"/>
+
+ <path d="M0 205 Q600 175 1200 205 L1200 230 Q600 200 0 230Z"
+       fill="url(#ruby-sheen)" opacity=".8"/>
+
+ <path d="M0 4 Q600 26 1200 4"
+       fill="none" stroke="#f51a3d" stroke-width="3" opacity=".58"/>
+
+ <path d="M0 292 Q600 270 1200 292"
+       fill="none" stroke="#a90025" stroke-width="3" opacity=".65"/>
+</g>
+<g id="spider-legs" transform="translate(920 150) scale(1.22) translate(-920 -150)" fill="none" stroke-linecap="round" stroke-linejoin="miter">
+
+ <!-- Black leg silhouettes -->
+ <g stroke="#010205" stroke-width="19">
+  <!-- Upper left: three distinct legs -->
+  <path d="M895 135 L855 112 L830 75 L840 48 L865 7"/>
+  <path d="M888 150 L850 140 L820 112 L805 78 L785 48"/>
+  <path d="M882 162 L840 158 L805 145 L770 120 L745 105"/>
+
+  <!-- Upper right -->
+  <path d="M945 135 L985 112 L1010 75 L1000 48 L975 7"/>
+  <path d="M952 150 L990 140 L1020 112 L1035 78 L1055 48"/>
+  <path d="M958 162 L1000 158 L1035 145 L1070 120 L1095 105"/>
+
+  <!-- Lower left: three long downward legs -->
+  <path d="M880 168 L825 185 L795 225 L780 275 L770 335" stroke-width="14"/>
+  <path d="M885 180 L845 215 L825 260 L815 335" stroke-width="14"/>
+  <path d="M900 190 L880 235 L870 285 L865 335" stroke-width="14"/>
+
+  <!-- Lower right -->
+  <path d="M960 168 L1015 185 L1045 225 L1060 275 L1070 335" stroke-width="14"/>
+  <path d="M955 180 L995 215 L1015 260 L1025 335" stroke-width="14"/>
+  <path d="M940 190 L960 235 L970 285 L975 335" stroke-width="14"/>
+ </g>
+
+ <!-- Metallic armor surfaces -->
+ <g stroke="url(#leg)" stroke-width="12">
+  <path d="M895 135 L855 112 L830 75 L840 48 L865 7"/>
+  <path d="M888 150 L850 140 L820 112 L805 78 L785 48"/>
+  <path d="M882 162 L840 158 L805 145 L770 120 L745 105"/>
+  <path d="M945 135 L985 112 L1010 75 L1000 48 L975 7"/>
+  <path d="M952 150 L990 140 L1020 112 L1035 78 L1055 48"/>
+  <path d="M958 162 L1000 158 L1035 145 L1070 120 L1095 105"/>
+  <path d="M880 168 L825 185 L795 225 L780 275 L770 335" stroke-width="8"/>
+  <path d="M885 180 L845 215 L825 260 L815 335" stroke-width="8"/>
+  <path d="M900 190 L880 235 L870 285 L865 335" stroke-width="8"/>
+  <path d="M960 168 L1015 185 L1045 225 L1060 275 L1070 335" stroke-width="8"/>
+  <path d="M955 180 L995 215 L1015 260 L1025 335" stroke-width="8"/>
+  <path d="M940 190 L960 235 L970 285 L975 335" stroke-width="8"/>
+ </g>
+
+ <!-- Narrow metallic highlights -->
+ <g stroke="#b8c4ce" stroke-width="1.8" opacity=".65">
+  <path d="M895 135L855 112L830 75L840 48"/>
+  <path d="M888 150L850 140L820 112L805 78"/>
+  <path d="M882 162L840 158L805 145L770 120"/>
+  <path d="M945 135L985 112L1010 75L1000 48"/>
+  <path d="M952 150L990 140L1020 112L1035 78"/>
+  <path d="M958 162L1000 158L1035 145L1070 120"/>
+  <path d="M880 168L825 185L795 225L780 275L770 325"/>
+  <path d="M885 180L845 215L825 260L815 325"/>
+  <path d="M900 190L880 235L870 285L865 325"/>
+  <path d="M960 168L1015 185L1045 225L1060 275L1070 325"/>
+  <path d="M955 180L995 215L1015 260L1025 325"/>
+  <path d="M940 190L960 235L970 285L975 325"/>
+ </g>
+
+ <!-- Angular armor joints -->
+ <g fill="url(#armor)" stroke="#8996a1" stroke-width="1.3">
+  <path d="M824 69L838 62L848 76L835 86Z"/>
+  <path d="M814 104L829 98L839 113L825 120Z"/>
+  <path d="M797 136L811 132L819 147L805 153Z"/>
+  <path d="M1016 69L1002 62L992 76L1005 86Z"/>
+  <path d="M1026 104L1011 98L1001 113L1015 120Z"/>
+  <path d="M1043 136L1029 132L1021 147L1035 153Z"/>
+  <path d="M793 184L808 181L815 198L800 202Z"/>
+  <path d="M814 234L829 229L835 245L820 250Z"/>
+  <path d="M875 253L889 250L893 267L878 270Z"/>
+  <path d="M1047 184L1032 181L1025 198L1040 202Z"/>
+  <path d="M1026 234L1011 229L1005 245L1020 250Z"/>
+  <path d="M965 253L951 250L947 267L962 270Z"/>
+ </g>
+</g>
+<!-- Central armored spider -->
+<!-- Abdomen -->
+<path transform="translate(920 232) scale(0.80) translate(-920 -232)" d="M920 180
+ C887 180 880 204 888 235
+ Q895 273 920 283
+ Q945 273 952 235
+ C960 204 953 180 920 180Z"
+ fill="url(#abdomen)" stroke="#8996a1" stroke-width="2"/>
+
+<!-- Abdomen segmented plates -->
+<g transform="translate(920 232) scale(0.80) translate(-920 -232)" fill="none" stroke="#a4b0ba" stroke-opacity=".35" stroke-width="1.5">
+ <path d="M890 210Q920 226 950 210"/>
+ <path d="M891 230Q920 247 949 230"/>
+ <path d="M898 252Q920 264 942 252"/>
+ <path d="M905 269Q920 276 935 269"/>
+ <path d="M920 190V278"/>
+</g>
+
+<!-- Thorax: long armored shield -->
+<path d="M920 98
+ C896 103 882 122 887 153
+ Q892 180 920 201
+ Q948 180 953 153
+ C958 122 944 103 920 98Z"
+ fill="url(#head)" stroke="#aeb8c0" stroke-opacity=".7" stroke-width="2"/>
+
+<!-- Thorax armor panels -->
+<g fill="none" stroke="#c1cbd2" stroke-opacity=".48" stroke-width="1.5">
+ <path d="M920 105V191"/>
+ <path d="M890 130Q920 145 950 130"/>
+ <path d="M889 151Q920 170 951 151"/>
+ <path d="M898 174L920 188L942 174"/>
+</g>
+
+<!-- Head and fangs -->
+<path d="M902 107Q920 91 938 107" fill="none" stroke="#c1cbd2" stroke-width="3" opacity=".65"/>
+<path d="M903 109Q895 125 901 134M937 109Q945 125 939 134" fill="none" stroke="#05080c" stroke-width="5"/>
+<g fill="#020407" stroke="#9ba7b0" stroke-width="1">
+ <circle cx="909" cy="123" r="3"/>
+ <circle cx="931" cy="123" r="3"/>
+</g>
+
+</g>
+<!-- Brand -->
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="55" y="78" fill="#e9c4c5" font-size="10" letter-spacing="5">THE DIGITAL UNIVERSE</text>
+ <text x="52" y="140" fill="#fff" font-size="55" font-weight="900" letter-spacing="1">FAIZVOID</text>
+ <rect x="55" y="155" width="205" height="2" fill="#e33142"/>
+ <text x="56" y="187" fill="#fff0f0" font-size="11">EXPLORING TECHNOLOGY, ONE IDEA AT A TIME.</text>
+ <text x="56" y="222" fill="#e29a9e" font-size="9" letter-spacing="3">CODE / CREATE / INNOVATE</text>
+</g>
+
+<rect width="1200" height="300" filter="url(#texture)" opacity=".25"/>
+<rect x="1" y="1" width="1198" height="298" fill="none" stroke="#d13a45" stroke-opacity=".4"/>
+
+
+
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

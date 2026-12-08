@@ -13,15 +13,57 @@
 ---
 
 ## <img src="https://img.shields.io/badge/01-E62429?style=flat-square" alt="01"/> ABOUT
+I'm a **Full-Stack Developer** passionate about engineering software, building digital products, and turning ambitious ideas into reality.
 
-I am an independent developer interested in building practical software, modern web experiences, and intelligent tools.
+I work across the development stack — from frontend interfaces and responsive websites to backend architecture, APIs, databases, automation, and intelligent applications.
 
-My work focuses on understanding how systems operate, solving problems through code, and continuously improving my engineering skills.
+### WHAT I BUILD
+- Full-stack websites and web applications
+- Backend systems, APIs, and database solutions
+- AI-powered applications and automation tools
+- Desktop utilities, developer tools, and software
+- Interactive digital experiences and custom solutions
 
-**Current direction:** Web development, backend systems, Python, AI-assisted tools, and software engineering.
+### PROGRAMMING LANGUAGES
+HTML, CSS, JavaScript, TypeScript, Python, C, C++, C#, Java, PHP, SQL, Go, Rust, Ruby, Swift, Kotlin, Dart, and more.
 
----
+### MY APPROACH
+- Learn new technologies and engineering concepts.
+- Understand problems and design practical solutions.
+- Build, test, improve, and deliver working software.
+- Explore ideas without limiting myself to one technology.
 
+**My mindset: If I can understand the problem, I can work towards building the solution.**
+
+**FULL STACK. FULL VISION. UNLIMITED POSSIBILITIES.**
+I'm a **Full-Stack Developer, Software Builder, and Game Development Enthusiast** passionate about turning ambitious ideas into real, working products.
+
+I explore multiple areas of engineering, from frontend development and backend architecture to game systems, artificial intelligence, automation, and interactive digital experiences.
+
+### WHAT I BUILD
+
+- **Web Development:** Responsive websites, full-stack applications, and modern interfaces.
+- **Software Engineering:** Backend systems, APIs, databases, desktop utilities, and custom tools.
+- **Game Development:** 3D environments, gameplay systems, mechanics, enemy AI, and immersive worlds.
+- **AI & Automation:** Intelligent applications, AI agents, and automated workflows.
+- **Creative Technology:** Interactive experiences and experimental projects.
+
+### GAME DEVELOPMENT PROJECTS
+
+- **SHADOW_PROTOCOL:** A cinematic military-themed 3D game project built with Godot.
+- **PLANET: ONE:** A long-term vision for a massive, realistic, expandable Earth-scale simulation.
+
+### PROGRAMMING LANGUAGES
+
+HTML, CSS, JavaScript, TypeScript, Python, C, C++, C#, Java, PHP, SQL, Go, Rust, Ruby, Swift, Kotlin, Dart, and more.
+
+### MY APPROACH
+
+I enjoy learning technologies, understanding complex systems, solving problems, and building solutions from the ground up.
+
+**If I can understand the problem, I can work towards building the solution.**
+
+**FULL STACK. GAME DEVELOPMENT. UNLIMITED POSSIBILITIES.**
 ## <img src="https://img.shields.io/badge/02-0866C6?style=flat-square" alt="02"/> TECHNICAL EXPERTISE
 
 | DOMAIN | FOCUS |
@@ -39,6 +81,8 @@ My work focuses on understanding how systems operate, solving problems through c
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,react,vite,tailwind,nodejs,express,flask,sqlite,git,github,vscode&theme=dark" width="140%" alt="Technology stack"/>
+
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,php,go,rust,kotlin,swift,dart,ruby,postgres,mysql,mongodb,docker,linux,powershell,bash&theme=dark" width="140%" alt="Additional technologies"/>
 
 </div>
 
@@ -167,3 +211,32 @@ A security-related repository. Its implementation and scope should be reviewed b
 <img src="https://img.shields.io/badge/FAIZVOID-080B14?style=for-the-badge&labelColor=E62429" alt="Faizvoid"/>
 
 </div>
+
+### PROGRAMMING LANGUAGES
+
+`C` · `C++` · `C#` · `Java` · `Python` · `JavaScript` · `TypeScript` · `PHP` · `Go` · `Rust` · `Ruby` · `Swift` · `Kotlin` · `Dart` · `GDScript` · `SQL`
+
+### FRONTEND DEVELOPMENT
+
+`HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `React` · `Vite` · `Tailwind CSS`
+
+### BACKEND DEVELOPMENT
+
+`Node.js` · `Express.js` · `Python` · `Flask` · `PHP` · `REST APIs`
+
+### DATABASES
+
+`SQL` · `SQLite` · `MySQL` · `PostgreSQL` · `MongoDB`
+
+### GAME DEVELOPMENT
+
+`Godot Engine` · `GDScript` · `C#` · `C++` · `3D Development` · `Game Mechanics` · `AI Systems`
+
+### TOOLS & ENVIRONMENTS
+
+`Git` · `GitHub` · `VS Code` · `Windows` · `Linux` · `Termux` · `npm`
+
+### CONTINUOUSLY EXPLORING
+
+`Assembly` · `Lua` · `R` · `Scala` · `Elixir` · `Haskell` · `Perl` · `Julia` · `Objective-C` · `F#` · `Clojure` · `Zig` · `Dart`
+

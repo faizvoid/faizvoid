@@ -1,0 +1,100 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1">
+  <stop stop-color="#050609"/><stop offset=".55" stop-color="#39070d"/><stop offset="1" stop-color="#08090e"/>
+ </linearGradient>
+ <radialGradient id="glow">
+  <stop stop-color="#d51b2a" stop-opacity=".55"/>
+  <stop offset="1" stop-color="#59000b" stop-opacity="0"/>
+ </radialGradient>
+ <radialGradient id="body" cx=".3" cy=".2">
+  <stop stop-color="#777b80"/><stop offset=".22" stop-color="#303338"/>
+  <stop offset=".65" stop-color="#090a0c"/><stop offset="1" stop-color="#000"/>
+ </radialGradient>
+ <linearGradient id="leg" x2="1" y2="1">
+  <stop stop-color="#85898d"/><stop offset=".2" stop-color="#24272b"/>
+  <stop offset=".65" stop-color="#030405"/><stop offset="1" stop-color="#696d72"/>
+ </linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="15"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+
+<!-- Dark cinematic atmosphere -->
+<rect width="1200" height="360" fill="url(#bg)"/>
+<ellipse cx="920" cy="170" rx="430" ry="280" fill="url(#glow)">
+ <animate attributeName="opacity" values=".65;.95;.65" dur="5s" repeatCount="indefinite"/>
+</ellipse>
+<ellipse cx="900" cy="170" rx="220" ry="120" fill="#d20c24" opacity=".08" filter="url(#blur)">
+ <animate attributeName="opacity" values=".04;.18;.04" dur="6s" repeatCount="indefinite"/>
+</ellipse>
+
+<!-- Web radial strands -->
+<g fill="none" stroke="#d3a0a3" stroke-width="1" opacity=".4">
+ <path d="M920 175L620 -20 M920 175L730 -30 M920 175L830 -30 M920 175L920 -40 M920 175L1030 -30 M920 175L1130 -20 M920 175L1250 40 M920 175L1260 140 M920 175L1250 260 M920 175L1160 390 M920 175L1040 410 M920 175L920 410 M920 175L790 410 M920 175L680 390 M920 175L550 260 M920 175L540 130"/>
+ <path d="M620 -20Q770 80 920 175Q1080 80 1250 40 M730 -30Q830 85 920 175Q1030 90 1130 -20 M830 -30Q870 80 920 175Q970 280 1040 410 M920 -40Q920 70 920 175Q920 290 920 410"/>
+ <path d="M540 130Q730 150 920 175Q1100 205 1260 140 M550 260Q750 205 920 175Q1100 155 1250 260 M680 390Q800 270 920 175Q1050 270 1160 390"/>
+ <path d="M650 50Q790 130 920 175Q1080 235 1200 330 M720 -20Q830 110 920 175Q1020 250 1100 370"/>
+</g>
+
+<!-- Moving silk highlight -->
+<path d="M550 260Q750 205 920 175Q1100 155 1250 260" fill="none" stroke="#fff0f0" stroke-width="2" opacity="0">
+ <animate attributeName="opacity" values="0;.65;0" dur="4s" repeatCount="indefinite"/>
+ <animate attributeName="stroke-width" values="1;2.5;1" dur="4s" repeatCount="indefinite"/>
+</path>
+
+<!-- Suspended spider: gentle natural motion -->
+<g>
+ <animateTransform attributeName="transform" type="translate" values="0 0;0 5;0 0;0 -3;0 0" dur="4s" repeatCount="indefinite"/>
+
+ <ellipse cx="920" cy="240" rx="210" ry="100" fill="#000" opacity=".7" filter="url(#shadow)"/>
+
+ <!-- Eight articulated legs -->
+ <g fill="none" stroke="#000" stroke-width="25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M875 155Q810 110 790 72T710 8"/>
+  <path d="M890 150Q855 95 855 55T840 -8"/>
+  <path d="M950 150Q985 95 985 55T1000 -8"/>
+  <path d="M965 155Q1030 110 1050 72T1130 8"/>
+  <path d="M870 205Q790 200 745 235T660 330"/>
+  <path d="M890 225Q845 260 850 305T825 375"/>
+  <path d="M950 225Q995 260 990 305T1015 375"/>
+  <path d="M970 205Q1050 200 1095 235T1180 330"/>
+ </g>
+ <g fill="none" stroke="url(#leg)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M875 155Q810 110 790 72T710 8 M890 150Q855 95 855 55T840 -8 M950 150Q985 95 985 55T1000 -8 M965 155Q1030 110 1050 72T1130 8"/>
+  <path d="M870 205Q790 200 745 235T660 330 M890 225Q845 260 850 305T825 375 M950 225Q995 260 990 305T1015 375 M970 205Q1050 200 1095 235T1180 330"/>
+ </g>
+
+ <!-- Joints -->
+ <g fill="#08090b" stroke="#777b80" stroke-width="2">
+  <circle cx="790" cy="72" r="10"/><circle cx="855" cy="55" r="9"/>
+  <circle cx="985" cy="55" r="9"/><circle cx="1050" cy="72" r="10"/>
+  <circle cx="745" cy="235" r="10"/><circle cx="850" cy="305" r="9"/>
+  <circle cx="990" cy="305" r="9"/><circle cx="1095" cy="235" r="10"/>
+ </g>
+
+ <!-- Abdomen and head -->
+ <ellipse cx="920" cy="230" rx="65" ry="82" fill="url(#body)" stroke="#55595e" stroke-width="1.5"/>
+ <ellipse cx="920" cy="137" rx="43" ry="42" fill="url(#body)" stroke="#55595e" stroke-width="1.5"/>
+ <path d="M883 115Q897 91 920 96" fill="none" stroke="#c5c7ca" stroke-width="3" opacity=".25"/>
+ <path d="M881 210Q895 176 916 170" fill="none" stroke="#bfc2c5" stroke-width="4" opacity=".18"/>
+ <ellipse cx="900" cy="220" rx="24" ry="38" fill="#fff" opacity=".05"/>
+ <g fill="#050607" stroke="#85898d" stroke-width="1.5">
+  <ellipse cx="905" cy="133" rx="7" ry="11"/>
+  <ellipse cx="935" cy="133" rx="7" ry="11"/>
+ </g>
+</g>
+
+<!-- Branding -->
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="58" y="93" fill="#d9a9ad" font-size="13" font-weight="bold" letter-spacing="5">THE DIGITAL UNIVERSE</text>
+ <text x="54" y="155" fill="#f5f5f7" font-size="61" font-weight="900" letter-spacing="2">FAIZVOID</text>
+ <path d="M58 173H350" stroke="#e62429" stroke-width="3">
+  <animate attributeName="opacity" values=".5;1;.5" dur="3s" repeatCount="indefinite"/>
+ </path>
+ <path d="M58 178H250" stroke="#0866c6" stroke-width="1.5"/>
+ <text x="60" y="207" fill="#e4d7d8" font-size="14" letter-spacing="1.4">EXPLORING TECHNOLOGY, ONE IDEA AT A TIME.</text>
+ <text x="60" y="246" fill="#a87c81" font-size="10" letter-spacing="3">CODE / CREATE / INNOVATE</text>
+</g>
+
+<rect x="1" y="1" width="1198" height="358" fill="none" stroke="#874047" stroke-opacity=".65"/>
+</svg>

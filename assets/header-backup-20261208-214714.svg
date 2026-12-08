@@ -1,0 +1,118 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+ <radialGradient id="bg" cx="76%" cy="42%" r="85%">
+  <stop stop-color="#b51c28"/><stop offset=".5" stop-color="#690d18"/><stop offset="1" stop-color="#10070c"/>
+ </radialGradient>
+ <radialGradient id="armor" cx="30%" cy="15%">
+  <stop stop-color="#87929d"/><stop offset=".2" stop-color="#35404b"/><stop offset=".6" stop-color="#111923"/><stop offset="1" stop-color="#020509"/>
+ </radialGradient>
+ <linearGradient id="limb" x2="1" y2="1">
+  <stop stop-color="#030609"/><stop offset=".35" stop-color="#65717c"/><stop offset=".5" stop-color="#111923"/><stop offset=".8" stop-color="#343e48"/><stop offset="1" stop-color="#020407"/>
+ </linearGradient>
+ <radialGradient id="glow"><stop stop-color="#f02b39" stop-opacity=".4"/><stop offset="1" stop-color="#8a101d" stop-opacity="0"/></radialGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="9"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .12"/></feComponentTransfer></filter>
+</defs>
+
+<!-- Crimson textured background -->
+<rect width="1200" height="320" fill="url(#bg)"/>
+<ellipse cx="920" cy="155" rx="370" ry="240" fill="url(#glow)"/>
+
+<!-- Spiderweb -->
+<g fill="none" stroke="#190a0d" stroke-width="3" opacity=".65">
+ <path d="M910 155L680 0M910 155L780 0M910 155L900 0M910 155L1020 0M910 155L1130 0M910 155L1200 45M910 155L1200 110M910 155L1200 180M910 155L1200 255M910 155L1100 320M910 155L1000 320M910 155L900 320M910 155L800 320M910 155L690 320"/>
+ <path d="M660 25Q910 90 1200 25M650 65Q910 130 1200 65M640 108Q910 170 1200 108M640 200Q910 250 1200 200M660 265Q910 300 1200 265"/>
+</g>
+<g fill="none" stroke="#e6a4a3" stroke-width="1" opacity=".23">
+ <path d="M660 25Q910 90 1200 25M650 65Q910 130 1200 65M640 108Q910 170 1200 108M640 200Q910 250 1200 200M660 265Q910 300 1200 265"/>
+ <path d="M740 0Q800 155 740 320M820 0Q865 155 820 320M1000 0Q960 155 1000 320M1100 0Q1030 155 1100 320"/>
+</g>
+
+<!-- Spider shadow -->
+<ellipse cx="920" cy="225" rx="170" ry="60" fill="#000" opacity=".8" filter="url(#shadow)"/>
+
+<!-- Eight armored legs -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke="#020407" stroke-width="21">
+  <path d="M875 130L825 75L765 15"/>
+  <path d="M895 140L870 78L850 12"/>
+  <path d="M875 165L800 135L715 65"/>
+  <path d="M880 185L810 225L725 290"/>
+  <path d="M945 130L995 75L1055 15"/>
+  <path d="M925 140L950 78L970 12"/>
+  <path d="M945 165L1020 135L1105 65"/>
+  <path d="M940 185L1010 225L1095 290"/>
+ </g>
+ <g stroke="url(#limb)" stroke-width="14">
+  <path d="M875 130L825 75L765 15"/>
+  <path d="M895 140L870 78L850 12"/>
+  <path d="M875 165L800 135L715 65"/>
+  <path d="M880 185L810 225L725 290"/>
+  <path d="M945 130L995 75L1055 15"/>
+  <path d="M925 140L950 78L970 12"/>
+  <path d="M945 165L1020 135L1105 65"/>
+  <path d="M940 185L1010 225L1095 290"/>
+ </g>
+ <g stroke="#b5c1cb" stroke-width="2" opacity=".55">
+  <path d="M875 130L825 75M895 140L870 78M875 165L800 135M880 185L810 225"/>
+  <path d="M945 130L995 75M925 140L950 78M945 165L1020 135M940 185L1010 225"/>
+ </g>
+</g>
+
+<!-- Articulated leg joints -->
+<g fill="url(#armor)" stroke="#9ca9b4" stroke-width="1.5">
+ <circle cx="825" cy="75" r="8"/><circle cx="870" cy="78" r="8"/>
+ <circle cx="800" cy="135" r="8"/><circle cx="810" cy="225" r="8"/>
+ <circle cx="995" cy="75" r="8"/><circle cx="950" cy="78" r="8"/>
+ <circle cx="1020" cy="135" r="8"/><circle cx="1010" cy="225" r="8"/>
+</g>
+
+<!-- Main armored cephalothorax -->
+<path d="M910 104
+ C876 104 858 127 865 160
+ C870 181 886 194 910 204
+ C934 194 950 181 955 160
+ C962 127 944 104 910 104Z"
+ fill="url(#armor)" stroke="#9aa7b3" stroke-width="2"/>
+
+<!-- Armor plates -->
+<g fill="none" stroke="#aab6c0" stroke-opacity=".42" stroke-width="1.5">
+ <path d="M910 109L910 193M875 132L910 151L945 132"/>
+ <path d="M879 153L910 169L941 153"/>
+ <path d="M889 179L910 190L931 179"/>
+</g>
+
+<!-- Abdomen -->
+<path d="M910 190
+ C870 192 872 229 882 257
+ Q910 290 938 257
+ C948 229 950 192 910 190Z"
+ fill="url(#armor)" stroke="#83909b" stroke-width="2"/>
+<g fill="none" stroke="#8996a2" stroke-opacity=".35">
+ <path d="M881 221Q910 239 939 221M885 244Q910 260 935 244M893 264Q910 275 927 264"/>
+</g>
+
+<!-- Head details -->
+<path d="M891 113Q910 95 929 113" fill="none" stroke="#c2cbd2" stroke-width="3" opacity=".5"/>
+<g fill="#020509" stroke="#9ca9b4" stroke-width="1.5">
+ <ellipse cx="895" cy="172" rx="4" ry="6"/>
+ <ellipse cx="925" cy="172" rx="4" ry="6"/>
+</g>
+
+<!-- Subtle living pulse -->
+<ellipse cx="910" cy="150" rx="50" ry="65" fill="none" stroke="#d8e0e8" opacity=".08">
+ <animate attributeName="opacity" values=".03;.16;.03" dur="4s" repeatCount="indefinite"/>
+</ellipse>
+
+<!-- Branding -->
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="55" y="78" fill="#f0c6c8" font-size="10" letter-spacing="5">THE DIGITAL UNIVERSE</text>
+ <text x="52" y="140" fill="#fff" font-size="55" font-weight="900" letter-spacing="1">FAIZVOID</text>
+ <rect x="55" y="155" width="205" height="2" fill="#e33142"/>
+ <text x="56" y="187" fill="#fff0f0" font-size="11">EXPLORING TECHNOLOGY, ONE IDEA AT A TIME.</text>
+ <text x="56" y="222" fill="#e29a9e" font-size="9" letter-spacing="3">CODE / CREATE / INNOVATE</text>
+</g>
+
+<rect width="1200" height="320" filter="url(#grain)" opacity=".25"/>
+<rect x="1" y="1" width="1198" height="318" fill="none" stroke="#d13a45" stroke-opacity=".45"/>
+</svg>
